@@ -5,7 +5,7 @@ import time
 import plotly.express as px
 
 # Page Config
-st.set_page_config(page_title="KYBR AI Elite Analytics", page_icon="💎", layout="wide")
+st.set_page_config(page_title=" AI Elite Analytics", page_icon="💎", layout="wide")
 
 # --- ADVANCED CUSTOM CSS ---
 st.markdown("""
@@ -42,7 +42,7 @@ def load_data():
         return pd.DataFrame()
 
 # Main Header
-st.markdown("<h1 style='text-align: center; font-size: 3rem;'><span class='neon-text'>KYBR</span> ELITE ANALYTICS</h1>", unsafe_allow_html=True)
+st.markdown("<h1 style='text-align: center; font-size: 3rem;'><span class='neon-text'></span> ELITE ANALYTICS</h1>", unsafe_allow_html=True)
 st.markdown("<p style='text-align: center; color: #a0aec0;'>Advanced ETL Pipeline with Statistical AI Anomaly Detection</p>", unsafe_allow_html=True)
 
 df = load_data()
@@ -89,3 +89,4 @@ else:
 
 time.sleep(60)
 st.rerun()
+
