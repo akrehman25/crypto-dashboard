@@ -59,7 +59,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # DATABASE CONNECTION (APNA NEON LINK YAHAN DALAIN)
-DB_URL = "YAHAN_APNA_NEON_LINK_PASTE_KAREIN"
+DB_URL = "postgresql://neondb_owner:npg_J9zgLMF5pVod@ep-snowy-sea-aihh1la4-pooler.c-4.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require"
 
 def load_data():
     try:
@@ -136,3 +136,4 @@ else:
 # Auto Refresh
 time.sleep(60)
 st.rerun()
+
